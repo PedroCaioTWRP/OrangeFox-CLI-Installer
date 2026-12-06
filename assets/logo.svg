@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+ <defs>
+  <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#ff9d22"/>
+   <stop offset="1" stop-color="#e65300"/>
+  </linearGradient>
+ </defs>
+ <rect width="900" height="300" rx="28" fill="#090909"/>
+ <path d="M90 205 L55 45 L150 105 L210 105 L305 45 L270 205 L220 260 L140 260 Z" fill="url(#orange)" stroke="#fff" stroke-width="5"/>
+ <path d="M115 155 L160 170 L190 155 L175 205 L150 225 L125 205 Z" fill="#090909"/>
+ <path d="M205 155 L250 170 L240 205 L215 225 L190 205 Z" fill="#090909"/>
+ <path d="M135 180 L165 185 L150 195 Z M205 185 L235 180 L220 195 Z" fill="#fff"/>
+ <text x="345" y="145" font-family="Arial,sans-serif" font-size="76" font-weight="bold" fill="url(#orange)">OrangeFox</text>
+ <text x="350" y="215" font-family="Arial,sans-serif" font-size="48" font-weight="bold" fill="#fff">CLI MOBILE</text>
+ <text x="350" y="260" font-family="Arial,sans-serif" font-size="24" fill="#aaa">Criador: PedroCaioTWRP</text>
+</svg>
